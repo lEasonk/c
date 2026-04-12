@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "task": "buy milk",
+    "completed": false,
+    "createdAt": "2026-04-12T13:51:23.628Z"
+  },
+  {
+    "id": 2,
+    "task": "finish homework",
+    "completed": false,
+    "createdAt": "2026-04-12T13:51:50.750Z"
+  }
+]

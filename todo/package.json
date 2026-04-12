@@ -1,0 +1,16 @@
+{
+  "name": "simple-todo-ai",
+  "version": "1.0.0",
+  "description": "A super simple terminal AI todo list tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["todo", "ai", "cli"],
+  "author": "",
+  "license": "MIT",
+  "bin": {
+    "todo-ai": "./index.js"
+  }
+}
